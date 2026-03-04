@@ -1,0 +1,222 @@
+[
+  {
+    "success": true,
+    "prediction": {
+      "targetMonth": "2025-01",
+      "predictedSales": 6804335,
+      "predictedSalesPKR": "PKR 6,804,335",
+      "confidence": 0.9499843538351163,
+      "model": "XGBoost Regression"
+    },
+    "trainingInfo": {
+      "period": "July 2024 - December 2024",
+      "startDate": "2024-06-30",
+      "endDate": "2024-12-30",
+      "sampleSize": 166
+    },
+    "metrics": {
+      "rmse": 1231,
+      "mae": 1002,
+      "r2": 1
+    },
+    "timestamp": "2025-09-04T07:52:25.999Z"
+  },
+  {
+    "success": true,
+    "prediction": {
+      "targetMonth": "2024-12",
+      "predictedSales": 6780902,
+      "predictedSalesPKR": "PKR 6,780,902",
+      "confidence": 0.9498723439948309,
+      "model": "XGBoost Regression"
+    },
+    "trainingInfo": {
+      "period": "January 2023 - November 2024",
+      "startDate": "2022-12-31",
+      "endDate": "2024-11-29",
+      "sampleSize": 582
+    },
+    "metrics": {
+      "rmse": 3157,
+      "mae": 2500,
+      "r2": 0.9999
+    },
+    "timestamp": "2025-09-08T17:19:50.023Z"
+  },
+  {
+    "success": true,
+    "prediction": {
+      "targetMonth": "2024-12",
+      "predictedSales": 5275999,
+      "predictedSalesPKR": "PKR 5,275,999",
+      "confidence": 0.9498417425588948,
+      "model": "XGBoost Regression"
+    },
+    "trainingInfo": {
+      "period": "January 2023 - November 2024",
+      "startDate": "2022-12-31",
+      "endDate": "2024-11-29",
+      "sampleSize": 582
+    },
+    "metrics": {
+      "rmse": 3516,
+      "mae": 2781,
+      "r2": 0.9998
+    },
+    "timestamp": "2025-09-08T17:20:40.872Z"
+  },
+  {
+    "success": true,
+    "prediction": {
+      "targetMonth": "2024-12",
+      "predictedSales": 5578228,
+      "predictedSalesPKR": "PKR 5,578,228",
+      "confidence": 0.9499159106875846,
+      "model": "XGBoost Regression"
+    },
+    "trainingInfo": {
+      "period": "January 2023 - November 2024",
+      "startDate": "2022-12-31",
+      "endDate": "2024-11-29",
+      "sampleSize": 582
+    },
+    "metrics": {
+      "rmse": 2563,
+      "mae": 2050,
+      "r2": 0.9999
+    },
+    "timestamp": "2025-09-08T17:21:33.317Z"
+  },
+  {
+    "success": true,
+    "prediction": {
+      "targetMonth": "2024-12",
+      "predictedSales": 5859496,
+      "predictedSalesPKR": "PKR 5,859,496",
+      "confidence": 0.9498338266588541,
+      "model": "XGBoost Regression"
+    },
+    "trainingInfo": {
+      "period": "January 2023 - November 2024",
+      "startDate": "2022-12-31",
+      "endDate": "2024-11-29",
+      "sampleSize": 582
+    },
+    "metrics": {
+      "rmse": 3602,
+      "mae": 2894,
+      "r2": 0.9998
+    },
+    "timestamp": "2025-09-08T17:27:09.136Z"
+  },
+  {
+    "success": true,
+    "prediction": {
+      "targetMonth": "2024-12",
+      "predictedSales": 6562003,
+      "predictedSalesPKR": "PKR 6,562,003",
+      "confidence": 0.9498578690499465,
+      "model": "XGBoost Regression"
+    },
+    "trainingInfo": {
+      "period": "January 2023 - November 2024",
+      "startDate": "2022-12-31",
+      "endDate": "2024-11-29",
+      "sampleSize": 582
+    },
+    "metrics": {
+      "rmse": 3332,
+      "mae": 2666,
+      "r2": 0.9999
+    },
+    "timestamp": "2025-09-08T17:27:24.665Z"
+  },
+  {
+    "success": true,
+    "prediction": {
+      "targetMonth": "2024-12",
+      "predictedSales": 5217210,
+      "predictedSalesPKR": "PKR 5,217,210",
+      "confidence": 0.9499004783052147,
+      "model": "XGBoost Regression"
+    },
+    "trainingInfo": {
+      "period": "January 2023 - November 2024",
+      "startDate": "2022-12-31",
+      "endDate": "2024-11-29",
+      "sampleSize": 582
+    },
+    "metrics": {
+      "rmse": 2788,
+      "mae": 2237,
+      "r2": 0.9999
+    },
+    "timestamp": "2025-09-08T18:06:24.361Z"
+  },
+  {
+    "success": true,
+    "prediction": {
+      "targetMonth": "2024-12",
+      "predictedSales": 5563091,
+      "predictedSalesPKR": "PKR 5,563,091",
+      "confidence": 0.9498978593985837,
+      "model": "XGBoost Regression"
+    },
+    "trainingInfo": {
+      "period": "January 2023 - November 2024",
+      "startDate": "2022-12-31",
+      "endDate": "2024-11-29",
+      "sampleSize": 582
+    },
+    "metrics": {
+      "rmse": 2824,
+      "mae": 2240,
+      "r2": 0.9999
+    },
+    "timestamp": "2025-09-11T03:12:26.202Z"
+  },
+  {
+    "success": true,
+    "prediction": {
+      "targetMonth": "2024-12",
+      "predictedSales": 6668490,
+      "predictedSalesPKR": "PKR 6,668,490",
+      "confidence": 0.9498575405699317,
+      "model": "XGBoost Regression"
+    },
+    "trainingInfo": {
+      "period": "January 2023 - November 2024",
+      "startDate": "2022-12-31",
+      "endDate": "2024-11-29",
+      "sampleSize": 582
+    },
+    "metrics": {
+      "rmse": 3336,
+      "mae": 2689,
+      "r2": 0.9999
+    },
+    "timestamp": "2025-09-11T03:12:51.027Z"
+  },
+  {
+    "success": true,
+    "prediction": {
+      "targetMonth": "2024-12",
+      "predictedSales": 5394084,
+      "predictedSalesPKR": "PKR 5,394,084",
+      "confidence": 0.9498818657417883,
+      "model": "XGBoost Regression"
+    },
+    "trainingInfo": {
+      "period": "January 2023 - November 2024",
+      "startDate": "2022-12-31",
+      "endDate": "2024-11-29",
+      "sampleSize": 582
+    },
+    "metrics": {
+      "rmse": 3037,
+      "mae": 2420,
+      "r2": 0.9999
+    },
+    "timestamp": "2025-09-11T03:24:52.993Z"
+  }
+]

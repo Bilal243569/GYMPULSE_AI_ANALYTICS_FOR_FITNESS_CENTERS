@@ -1,0 +1,71 @@
+{
+  "High Risk Members": {
+    "strategies": [
+      "\ud83c\udfaf Immediate Retention Campaign: Send personalized discount offers (20-30% off next membership)",
+      "\ud83d\udcde Personal Outreach: Call high-value members for one-on-one consultation",
+      "\ud83c\udf81 Exclusive Perks: Offer free personal training sessions or nutrition consultations",
+      "\ud83d\udcb3 Flexible Payment: Introduce monthly payment plans for annual memberships",
+      "\ud83c\udfc6 Win-back Program: Create a '30-day challenge' with prizes and community support"
+    ],
+    "kpis": "Target: Reduce churn by 25%, Increase retention rate to 70%",
+    "timeline": "Immediate action required (next 7 days)"
+  },
+  "Medium Risk Members": {
+    "strategies": [
+      "\ud83d\udce7 Email Engagement: Send weekly fitness tips and success stories",
+      "\ud83c\udf89 Event Invitations: Invite to special classes, workshops, or community events",
+      "\ud83d\udcf1 App Engagement: Encourage use of fitness tracking app with rewards",
+      "\ud83d\udc65 Group Programs: Suggest group fitness classes or buddy system",
+      "\ud83d\udd14 Check-in Reminders: Automated friendly reminders about unused membership days"
+    ],
+    "kpis": "Target: Increase engagement by 40%, Prevent 80% from moving to high risk",
+    "timeline": "Deploy within 2 weeks"
+  },
+  "Low Risk Members": {
+    "strategies": [
+      "\u2b50 Loyalty Rewards: Implement points system for regular attendance",
+      "\ud83c\udfc5 Premium Upgrades: Offer exclusive access to new equipment or classes",
+      "\ud83d\udc51 VIP Treatment: Priority booking for popular classes and services",
+      "\ud83e\udd1d Referral Program: Reward for bringing new members (both get benefits)",
+      "\ud83d\udcca Progress Tracking: Provide detailed fitness analytics and goal-setting tools"
+    ],
+    "kpis": "Target: Increase average spend by 15%, Achieve 95% retention rate",
+    "timeline": "Implement gradually over 1 month"
+  },
+  "Non-Active Members": {
+    "strategies": [
+      "\ud83d\udd04 Re-activation Campaign: 'We miss you' email with free comeback week",
+      "\ud83c\udd95 Fresh Start Program: Offer updated fitness assessment and new workout plan",
+      "\ud83d\udcb0 Special Offers: Significant discounts or bonus months for returning",
+      "\ud83c\udfe0 Home Workout Options: Provide online classes or app access during transition",
+      "\ud83e\udd1d Personal Touch: Former trainer or staff member reaches out personally"
+    ],
+    "kpis": "Target: Reactivate 20% of non-active members within 60 days",
+    "timeline": "Launch campaign within 1 week"
+  },
+  "Active Members": {
+    "strategies": [
+      "\ud83d\ude80 Advanced Programs: Offer specialized training (HIIT, crossfit, yoga certification)",
+      "\ud83c\udfaf Goal Enhancement: Help set and track ambitious fitness goals",
+      "\ud83c\udf1f Community Leadership: Invite to become fitness mentors or class assistants",
+      "\ud83d\udcc8 Performance Analytics: Provide detailed progress reports and recommendations",
+      "\ud83c\udfaa Exclusive Events: VIP access to fitness challenges, competitions, or workshops"
+    ],
+    "kpis": "Target: Maintain 98% satisfaction, Increase upselling by 25%",
+    "timeline": "Ongoing enhancement program"
+  },
+  "Revenue Optimization": [
+    "\ud83d\udcca Dynamic Pricing: Implement time-based pricing for peak/off-peak hours",
+    "\ud83c\udfaf Upselling: Target active members with premium services (PT, nutrition, massage)",
+    "\ud83d\udc8e Premium Tiers: Create VIP membership with exclusive benefits",
+    "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67\u200d\ud83d\udc66 Family Packages: Develop family and corporate membership discounts",
+    "\ud83c\udfe2 Corporate Partnerships: Establish B2B relationships for group memberships"
+  ],
+  "Operational Efficiency": [
+    "\ud83e\udd16 Automate Communications: Use AI chatbots for basic member inquiries",
+    "\ud83d\udcf1 Mobile App: Develop comprehensive app for booking, payment, and tracking",
+    "\ud83d\udcb3 Payment Automation: Implement auto-renewal and digital payment systems",
+    "\ud83d\udcc8 Predictive Analytics: Use ML models for inventory and staff scheduling",
+    "\ud83d\udd17 Integration: Connect all systems (CRM, billing, access control) for seamless experience"
+  ]
+}

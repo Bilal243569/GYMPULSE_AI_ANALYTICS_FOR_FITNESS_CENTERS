@@ -1,0 +1,432 @@
+{
+  "success": true,
+  "timestamp": "2025-09-11T03:24:01.114Z",
+  "actualSalesData": {
+    "period": "July 2024 - December 2024",
+    "months": [
+      {
+        "month": "2023-01",
+        "monthName": "January 2023",
+        "year": 2023,
+        "totalSales": 10333100,
+        "formattedSales": "PKR 10,333,100",
+        "transactionCount": 721,
+        "averageTransactionValue": 14332,
+        "formattedAvgTransaction": "PKR 14,332"
+      },
+      {
+        "month": "2023-02",
+        "monthName": "February 2023",
+        "year": 2023,
+        "totalSales": 10425750,
+        "formattedSales": "PKR 10,425,750",
+        "transactionCount": 695,
+        "averageTransactionValue": 15001,
+        "formattedAvgTransaction": "PKR 15,001"
+      },
+      {
+        "month": "2023-03",
+        "monthName": "March 2023",
+        "year": 2023,
+        "totalSales": 8586025,
+        "formattedSales": "PKR 8,586,025",
+        "transactionCount": 664,
+        "averageTransactionValue": 12931,
+        "formattedAvgTransaction": "PKR 12,931"
+      },
+      {
+        "month": "2023-04",
+        "monthName": "April 2023",
+        "year": 2023,
+        "totalSales": 5369200,
+        "formattedSales": "PKR 5,369,200",
+        "transactionCount": 407,
+        "averageTransactionValue": 13192,
+        "formattedAvgTransaction": "PKR 13,192"
+      },
+      {
+        "month": "2023-05",
+        "monthName": "May 2023",
+        "year": 2023,
+        "totalSales": 15249902,
+        "formattedSales": "PKR 15,249,902",
+        "transactionCount": 1006,
+        "averageTransactionValue": 15159,
+        "formattedAvgTransaction": "PKR 15,159"
+      },
+      {
+        "month": "2023-06",
+        "monthName": "June 2023",
+        "year": 2023,
+        "totalSales": 12496800,
+        "formattedSales": "PKR 12,496,800",
+        "transactionCount": 855,
+        "averageTransactionValue": 14616,
+        "formattedAvgTransaction": "PKR 14,616"
+      },
+      {
+        "month": "2023-07",
+        "monthName": "July 2023",
+        "year": 2023,
+        "totalSales": 11874517,
+        "formattedSales": "PKR 11,874,517",
+        "transactionCount": 699,
+        "averageTransactionValue": 16988,
+        "formattedAvgTransaction": "PKR 16,988"
+      },
+      {
+        "month": "2023-08",
+        "monthName": "August 2023",
+        "year": 2023,
+        "totalSales": 16687686,
+        "formattedSales": "PKR 16,687,686",
+        "transactionCount": 945,
+        "averageTransactionValue": 17659,
+        "formattedAvgTransaction": "PKR 17,659"
+      },
+      {
+        "month": "2023-09",
+        "monthName": "September 2023",
+        "year": 2023,
+        "totalSales": 14748966,
+        "formattedSales": "PKR 14,748,966",
+        "transactionCount": 786,
+        "averageTransactionValue": 18765,
+        "formattedAvgTransaction": "PKR 18,765"
+      },
+      {
+        "month": "2023-10",
+        "monthName": "October 2023",
+        "year": 2023,
+        "totalSales": 11309216,
+        "formattedSales": "PKR 11,309,216",
+        "transactionCount": 710,
+        "averageTransactionValue": 15928,
+        "formattedAvgTransaction": "PKR 15,928"
+      },
+      {
+        "month": "2023-11",
+        "monthName": "November 2023",
+        "year": 2023,
+        "totalSales": 11201471,
+        "formattedSales": "PKR 11,201,471",
+        "transactionCount": 570,
+        "averageTransactionValue": 19652,
+        "formattedAvgTransaction": "PKR 19,652"
+      },
+      {
+        "month": "2023-12",
+        "monthName": "December 2023",
+        "year": 2023,
+        "totalSales": 10206420,
+        "formattedSales": "PKR 10,206,420",
+        "transactionCount": 509,
+        "averageTransactionValue": 20052,
+        "formattedAvgTransaction": "PKR 20,052"
+      },
+      {
+        "month": "2024-01",
+        "monthName": "January 2024",
+        "year": 2024,
+        "totalSales": 11725300,
+        "formattedSales": "PKR 11,725,300",
+        "transactionCount": 576,
+        "averageTransactionValue": 20356,
+        "formattedAvgTransaction": "PKR 20,356"
+      },
+      {
+        "month": "2024-02",
+        "monthName": "February 2024",
+        "year": 2024,
+        "totalSales": 10729893,
+        "formattedSales": "PKR 10,729,893",
+        "transactionCount": 542,
+        "averageTransactionValue": 19797,
+        "formattedAvgTransaction": "PKR 19,797"
+      },
+      {
+        "month": "2024-03",
+        "monthName": "March 2024",
+        "year": 2024,
+        "totalSales": 9421790,
+        "formattedSales": "PKR 9,421,790",
+        "transactionCount": 453,
+        "averageTransactionValue": 20799,
+        "formattedAvgTransaction": "PKR 20,799"
+      },
+      {
+        "month": "2024-04",
+        "monthName": "April 2024",
+        "year": 2024,
+        "totalSales": 10147256,
+        "formattedSales": "PKR 10,147,256",
+        "transactionCount": 486,
+        "averageTransactionValue": 20879,
+        "formattedAvgTransaction": "PKR 20,879"
+      },
+      {
+        "month": "2024-05",
+        "monthName": "May 2024",
+        "year": 2024,
+        "totalSales": 14014126,
+        "formattedSales": "PKR 14,014,126",
+        "transactionCount": 748,
+        "averageTransactionValue": 18735,
+        "formattedAvgTransaction": "PKR 18,735"
+      },
+      {
+        "month": "2024-06",
+        "monthName": "June 2024",
+        "year": 2024,
+        "totalSales": 12151777,
+        "formattedSales": "PKR 12,151,777",
+        "transactionCount": 651,
+        "averageTransactionValue": 18666,
+        "formattedAvgTransaction": "PKR 18,666"
+      },
+      {
+        "month": "2024-07",
+        "monthName": "July 2024",
+        "year": 2024,
+        "totalSales": 17932080,
+        "formattedSales": "PKR 17,932,080",
+        "transactionCount": 878,
+        "averageTransactionValue": 20424,
+        "formattedAvgTransaction": "PKR 20,424"
+      },
+      {
+        "month": "2024-08",
+        "monthName": "August 2024",
+        "year": 2024,
+        "totalSales": 15047690,
+        "formattedSales": "PKR 15,047,690",
+        "transactionCount": 806,
+        "averageTransactionValue": 18670,
+        "formattedAvgTransaction": "PKR 18,670"
+      },
+      {
+        "month": "2024-09",
+        "monthName": "September 2024",
+        "year": 2024,
+        "totalSales": 14278106,
+        "formattedSales": "PKR 14,278,106",
+        "transactionCount": 684,
+        "averageTransactionValue": 20874,
+        "formattedAvgTransaction": "PKR 20,874"
+      },
+      {
+        "month": "2024-10",
+        "monthName": "October 2024",
+        "year": 2024,
+        "totalSales": 13455466,
+        "formattedSales": "PKR 13,455,466",
+        "transactionCount": 580,
+        "averageTransactionValue": 23199,
+        "formattedAvgTransaction": "PKR 23,199"
+      },
+      {
+        "month": "2024-11",
+        "monthName": "November 2024",
+        "year": 2024,
+        "totalSales": 10069375,
+        "formattedSales": "PKR 10,069,375",
+        "transactionCount": 521,
+        "averageTransactionValue": 19327,
+        "formattedAvgTransaction": "PKR 19,327"
+      }
+    ],
+    "totalSales": 277461912,
+    "totalTransactions": 15492
+  },
+  "prediction": {
+    "targetMonth": "2024-12",
+    "predictedSales": 5102929,
+    "formattedPredictedSales": "PKR 5,102,929",
+    "confidence": 0.9497579570325745,
+    "model": "XGBoost Regression",
+    "metrics": {
+      "rmse": 4347.726162157356,
+      "mae": 3484.2212684069445,
+      "r2": 0.9997579570325745,
+      "trainingPeriod": {
+        "startDate": "2022-12-31T19:00:00.000Z",
+        "endDate": "2024-11-29T19:00:00.000Z",
+        "description": "January 2023 - November 2024"
+      },
+      "sampleSize": 582
+    }
+  },
+  "actualJanuary2025": {
+    "month": "2024-12",
+    "monthName": "January 2025",
+    "totalSales": 12101922,
+    "formattedSales": "PKR 12,101,922",
+    "transactionCount": 581,
+    "averageTransactionValue": 20829,
+    "formattedAvgTransaction": "PKR 20,829"
+  },
+  "comparison": {
+    "available": true,
+    "predictionAccuracy": 42.17,
+    "absoluteError": 6998993,
+    "formattedAbsoluteError": "PKR 6,998,993",
+    "percentageError": 57.83,
+    "accuracyLevel": "Needs Improvement",
+    "summary": "Model underestimated by 57.8%. Prediction was 42.2% accurate."
+  },
+  "chartData": {
+    "historical": [
+      {
+        "month": "January 2023",
+        "value": 10333100,
+        "type": "actual",
+        "formatted": "PKR 10,333,100"
+      },
+      {
+        "month": "February 2023",
+        "value": 10425750,
+        "type": "actual",
+        "formatted": "PKR 10,425,750"
+      },
+      {
+        "month": "March 2023",
+        "value": 8586025,
+        "type": "actual",
+        "formatted": "PKR 8,586,025"
+      },
+      {
+        "month": "April 2023",
+        "value": 5369200,
+        "type": "actual",
+        "formatted": "PKR 5,369,200"
+      },
+      {
+        "month": "May 2023",
+        "value": 15249902,
+        "type": "actual",
+        "formatted": "PKR 15,249,902"
+      },
+      {
+        "month": "June 2023",
+        "value": 12496800,
+        "type": "actual",
+        "formatted": "PKR 12,496,800"
+      },
+      {
+        "month": "July 2023",
+        "value": 11874517,
+        "type": "actual",
+        "formatted": "PKR 11,874,517"
+      },
+      {
+        "month": "August 2023",
+        "value": 16687686,
+        "type": "actual",
+        "formatted": "PKR 16,687,686"
+      },
+      {
+        "month": "September 2023",
+        "value": 14748966,
+        "type": "actual",
+        "formatted": "PKR 14,748,966"
+      },
+      {
+        "month": "October 2023",
+        "value": 11309216,
+        "type": "actual",
+        "formatted": "PKR 11,309,216"
+      },
+      {
+        "month": "November 2023",
+        "value": 11201471,
+        "type": "actual",
+        "formatted": "PKR 11,201,471"
+      },
+      {
+        "month": "December 2023",
+        "value": 10206420,
+        "type": "actual",
+        "formatted": "PKR 10,206,420"
+      },
+      {
+        "month": "January 2024",
+        "value": 11725300,
+        "type": "actual",
+        "formatted": "PKR 11,725,300"
+      },
+      {
+        "month": "February 2024",
+        "value": 10729893,
+        "type": "actual",
+        "formatted": "PKR 10,729,893"
+      },
+      {
+        "month": "March 2024",
+        "value": 9421790,
+        "type": "actual",
+        "formatted": "PKR 9,421,790"
+      },
+      {
+        "month": "April 2024",
+        "value": 10147256,
+        "type": "actual",
+        "formatted": "PKR 10,147,256"
+      },
+      {
+        "month": "May 2024",
+        "value": 14014126,
+        "type": "actual",
+        "formatted": "PKR 14,014,126"
+      },
+      {
+        "month": "June 2024",
+        "value": 12151777,
+        "type": "actual",
+        "formatted": "PKR 12,151,777"
+      },
+      {
+        "month": "July 2024",
+        "value": 17932080,
+        "type": "actual",
+        "formatted": "PKR 17,932,080"
+      },
+      {
+        "month": "August 2024",
+        "value": 15047690,
+        "type": "actual",
+        "formatted": "PKR 15,047,690"
+      },
+      {
+        "month": "September 2024",
+        "value": 14278106,
+        "type": "actual",
+        "formatted": "PKR 14,278,106"
+      },
+      {
+        "month": "October 2024",
+        "value": 13455466,
+        "type": "actual",
+        "formatted": "PKR 13,455,466"
+      },
+      {
+        "month": "November 2024",
+        "value": 10069375,
+        "type": "actual",
+        "formatted": "PKR 10,069,375"
+      }
+    ],
+    "prediction": {
+      "month": "January 2025",
+      "value": 5102929,
+      "type": "predicted",
+      "formatted": "PKR 5,102,929",
+      "confidence": 0.9497579570325745
+    },
+    "actualJanuary": {
+      "month": "January 2025",
+      "value": 12101922,
+      "type": "actual",
+      "formatted": "PKR 12,101,922"
+    }
+  }
+}

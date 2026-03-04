@@ -1,0 +1,1643 @@
+[
+  {
+    "success": true,
+    "analysis": {
+      "trainingPeriod": {
+        "description": "January 2023 - November 2024",
+        "dataPoints": 23,
+        "totalSales": 276706912,
+        "avgMonthlySales": 12030735
+      },
+      "prediction": {
+        "targetMonth": "December 2024",
+        "predictedSales": 4508551,
+        "formattedPrediction": "PKR 4,508,551",
+        "confidence": 0.7,
+        "adjustmentFactor": 0.8075,
+        "model": "Optimized XGBoost Regression"
+      },
+      "actualResults": {
+        "actualSales": 11234122,
+        "formattedActual": "PKR 11,234,122",
+        "transactionCount": 544,
+        "avgTransactionValue": 20651,
+        "newMemberCount": 156,
+        "cashRatio": 0.36942097759664005,
+        "cardRatio": 0.63057902240336
+      },
+      "comparison": {
+        "predictionAccuracy": 40.132651220985494,
+        "absoluteError": 6725571,
+        "percentageError": 59.867348779014506,
+        "goalAchieved": true
+      },
+      "modelPerformance": {
+        "accuracy": 0,
+        "rmse": 583847,
+        "mae": 442648,
+        "r2": 0,
+        "mape": 188.9,
+        "sampleSize": 558,
+        "featureImportance": {
+          "sales_lag_1": 0.001948183701015035,
+          "sales_lag_2": 0.00211405670152531,
+          "sales_lag_3": 0.0007932343490014469,
+          "sales_lag_4": 0.002840941742314429,
+          "sales_lag_5": 0.003100381063079776,
+          "sales_lag_6": 0.0016828562044346861,
+          "sales_lag_7": 0.0021468223735639966,
+          "ma_3_day": 0.0023470121403466855,
+          "ma_7_day": 0.0029161487296567403,
+          "ma_14_day": 0.0029754738218136937,
+          "ma_30_day": 0.007954208393781395,
+          "ema_3_day": 0.00330478613688327,
+          "ema_7_day": 0.009826593386119322,
+          "ema_14_day": 0.0062591406450202575,
+          "day_of_week": 0.06492056658597191,
+          "day_of_month": 0.11037659234657225,
+          "month": 0.041526400857405214,
+          "year": 0.00021051065383908586,
+          "quarter": 0.006689621792518802,
+          "is_weekend": 0.23294904199717112,
+          "is_month_start": 0.0004311028138057603,
+          "is_month_end": 0.007103902254479765,
+          "is_quarter_end": 0.0005090503203875619,
+          "transaction_count": 0.010126722860072932,
+          "avg_transaction_value": 0.06944448266760858,
+          "new_member_count": 0.014996942201967919,
+          "new_member_ratio": 0.0050736155955683464,
+          "cash_ratio": 0.001733881509775396,
+          "card_ratio": 0.00040594577411397876,
+          "membership_duration_avg": 0.00396248565620881,
+          "weekly_seasonality_sin": 0.013111464655894953,
+          "weekly_seasonality_cos": 0.036181063968907703,
+          "monthly_seasonality_sin": 0.007112965427637235,
+          "monthly_seasonality_cos": 0.0037575746629265713,
+          "yearly_seasonality_sin": 0.03543576217306907,
+          "yearly_seasonality_cos": 0.003241268909205214,
+          "volatility_7_day": 0.0022524556711568987,
+          "volatility_30_day": 0.003665805567449148,
+          "trend_7_day": 0.0004914001293643984,
+          "trend_30_day": 0.0038032570636381768,
+          "sales_percentile_rank": 0.26633047139234844,
+          "transaction_intensity": 0.0039458051023787254
+        }
+      },
+      "modelInsights": {
+        "topFeatures": [
+          "sales_percentile_rank",
+          "is_weekend",
+          "day_of_month",
+          "avg_transaction_value",
+          "day_of_week"
+        ],
+        "seasonalPattern": [
+          11725300,
+          10729893,
+          9421790,
+          10147256,
+          14014126,
+          12151777,
+          17932080,
+          15047690,
+          14278106,
+          13455466,
+          9314375,
+          10206420
+        ],
+        "trendDirection": "increasing",
+        "volatility": 23.3
+      },
+      "monthlyTrends": [
+        {
+          "month": "2023-01",
+          "year": 2023,
+          "sales": 10333100,
+          "formattedSales": "PKR 10,333,100",
+          "transactions": 721,
+          "avgValue": 14332,
+          "newMembers": 188,
+          "cashRatio": 45.4,
+          "cardRatio": 54.6
+        },
+        {
+          "month": "2023-02",
+          "year": 2023,
+          "sales": 10425750,
+          "formattedSales": "PKR 10,425,750",
+          "transactions": 695,
+          "avgValue": 15001,
+          "newMembers": 183,
+          "cashRatio": 53.2,
+          "cardRatio": 46.8
+        },
+        {
+          "month": "2023-03",
+          "year": 2023,
+          "sales": 8586025,
+          "formattedSales": "PKR 8,586,025",
+          "transactions": 664,
+          "avgValue": 12931,
+          "newMembers": 153,
+          "cashRatio": 46.8,
+          "cardRatio": 53.2
+        },
+        {
+          "month": "2023-04",
+          "year": 2023,
+          "sales": 5369200,
+          "formattedSales": "PKR 5,369,200",
+          "transactions": 407,
+          "avgValue": 13192,
+          "newMembers": 96,
+          "cashRatio": 53.4,
+          "cardRatio": 46.6
+        },
+        {
+          "month": "2023-05",
+          "year": 2023,
+          "sales": 15249902,
+          "formattedSales": "PKR 15,249,902",
+          "transactions": 1006,
+          "avgValue": 15159,
+          "newMembers": 262,
+          "cashRatio": 46.5,
+          "cardRatio": 53.5
+        },
+        {
+          "month": "2023-06",
+          "year": 2023,
+          "sales": 12496800,
+          "formattedSales": "PKR 12,496,800",
+          "transactions": 855,
+          "avgValue": 14616,
+          "newMembers": 212,
+          "cashRatio": 43.9,
+          "cardRatio": 56.1
+        },
+        {
+          "month": "2023-07",
+          "year": 2023,
+          "sales": 11874517,
+          "formattedSales": "PKR 11,874,517",
+          "transactions": 699,
+          "avgValue": 16988,
+          "newMembers": 206,
+          "cashRatio": 48.5,
+          "cardRatio": 51.5
+        },
+        {
+          "month": "2023-08",
+          "year": 2023,
+          "sales": 16687686,
+          "formattedSales": "PKR 16,687,686",
+          "transactions": 945,
+          "avgValue": 17659,
+          "newMembers": 287,
+          "cashRatio": 41.7,
+          "cardRatio": 58.3
+        },
+        {
+          "month": "2023-09",
+          "year": 2023,
+          "sales": 14748966,
+          "formattedSales": "PKR 14,748,966",
+          "transactions": 786,
+          "avgValue": 18765,
+          "newMembers": 198,
+          "cashRatio": 40.1,
+          "cardRatio": 59.9
+        },
+        {
+          "month": "2023-10",
+          "year": 2023,
+          "sales": 11309216,
+          "formattedSales": "PKR 11,309,216",
+          "transactions": 710,
+          "avgValue": 15928,
+          "newMembers": 171,
+          "cashRatio": 43.5,
+          "cardRatio": 56.5
+        },
+        {
+          "month": "2023-11",
+          "year": 2023,
+          "sales": 11201471,
+          "formattedSales": "PKR 11,201,471",
+          "transactions": 570,
+          "avgValue": 19652,
+          "newMembers": 163,
+          "cashRatio": 42.6,
+          "cardRatio": 57.4
+        },
+        {
+          "month": "2023-12",
+          "year": 2023,
+          "sales": 10206420,
+          "formattedSales": "PKR 10,206,420",
+          "transactions": 509,
+          "avgValue": 20052,
+          "newMembers": 154,
+          "cashRatio": 38,
+          "cardRatio": 62
+        },
+        {
+          "month": "2024-01",
+          "year": 2024,
+          "sales": 11725300,
+          "formattedSales": "PKR 11,725,300",
+          "transactions": 576,
+          "avgValue": 20356,
+          "newMembers": 194,
+          "cashRatio": 37.5,
+          "cardRatio": 62.5
+        },
+        {
+          "month": "2024-02",
+          "year": 2024,
+          "sales": 10729893,
+          "formattedSales": "PKR 10,729,893",
+          "transactions": 542,
+          "avgValue": 19797,
+          "newMembers": 172,
+          "cashRatio": 35.6,
+          "cardRatio": 64.4
+        },
+        {
+          "month": "2024-03",
+          "year": 2024,
+          "sales": 9421790,
+          "formattedSales": "PKR 9,421,790",
+          "transactions": 453,
+          "avgValue": 20799,
+          "newMembers": 144,
+          "cashRatio": 38.1,
+          "cardRatio": 61.9
+        },
+        {
+          "month": "2024-04",
+          "year": 2024,
+          "sales": 10147256,
+          "formattedSales": "PKR 10,147,256",
+          "transactions": 486,
+          "avgValue": 20879,
+          "newMembers": 154,
+          "cashRatio": 40.3,
+          "cardRatio": 59.7
+        },
+        {
+          "month": "2024-05",
+          "year": 2024,
+          "sales": 14014126,
+          "formattedSales": "PKR 14,014,126",
+          "transactions": 748,
+          "avgValue": 18735,
+          "newMembers": 237,
+          "cashRatio": 39,
+          "cardRatio": 61
+        },
+        {
+          "month": "2024-06",
+          "year": 2024,
+          "sales": 12151777,
+          "formattedSales": "PKR 12,151,777",
+          "transactions": 651,
+          "avgValue": 18666,
+          "newMembers": 203,
+          "cashRatio": 34.8,
+          "cardRatio": 65.2
+        },
+        {
+          "month": "2024-07",
+          "year": 2024,
+          "sales": 17932080,
+          "formattedSales": "PKR 17,932,080",
+          "transactions": 878,
+          "avgValue": 20424,
+          "newMembers": 306,
+          "cashRatio": 31.8,
+          "cardRatio": 68.2
+        },
+        {
+          "month": "2024-08",
+          "year": 2024,
+          "sales": 15047690,
+          "formattedSales": "PKR 15,047,690",
+          "transactions": 806,
+          "avgValue": 18670,
+          "newMembers": 272,
+          "cashRatio": 30.3,
+          "cardRatio": 69.7
+        },
+        {
+          "month": "2024-09",
+          "year": 2024,
+          "sales": 14278106,
+          "formattedSales": "PKR 14,278,106",
+          "transactions": 684,
+          "avgValue": 20874,
+          "newMembers": 218,
+          "cashRatio": 26.4,
+          "cardRatio": 73.6
+        },
+        {
+          "month": "2024-10",
+          "year": 2024,
+          "sales": 13455466,
+          "formattedSales": "PKR 13,455,466",
+          "transactions": 580,
+          "avgValue": 23199,
+          "newMembers": 165,
+          "cashRatio": 33.7,
+          "cardRatio": 66.3
+        },
+        {
+          "month": "2024-11",
+          "year": 2024,
+          "sales": 9314375,
+          "formattedSales": "PKR 9,314,375",
+          "transactions": 496,
+          "avgValue": 18779,
+          "newMembers": 141,
+          "cashRatio": 34.9,
+          "cardRatio": 65.1
+        }
+      ],
+      "visualizationData": {
+        "actualVsPredicted": {
+          "actual": 11234122,
+          "predicted": 4508551,
+          "accuracy": 40.132651220985494,
+          "error": 59.867348779014506,
+          "goalAchieved": true
+        },
+        "monthlyChart": [
+          {
+            "month": "Jan 23",
+            "sales": 10333,
+            "transactions": 721,
+            "newMembers": 188,
+            "isPrediction": false
+          },
+          {
+            "month": "Feb 23",
+            "sales": 10426,
+            "transactions": 695,
+            "newMembers": 183,
+            "isPrediction": false
+          },
+          {
+            "month": "Mar 23",
+            "sales": 8586,
+            "transactions": 664,
+            "newMembers": 153,
+            "isPrediction": false
+          },
+          {
+            "month": "Apr 23",
+            "sales": 5369,
+            "transactions": 407,
+            "newMembers": 96,
+            "isPrediction": false
+          },
+          {
+            "month": "May 23",
+            "sales": 15250,
+            "transactions": 1006,
+            "newMembers": 262,
+            "isPrediction": false
+          },
+          {
+            "month": "Jun 23",
+            "sales": 12497,
+            "transactions": 855,
+            "newMembers": 212,
+            "isPrediction": false
+          },
+          {
+            "month": "Jul 23",
+            "sales": 11875,
+            "transactions": 699,
+            "newMembers": 206,
+            "isPrediction": false
+          },
+          {
+            "month": "Aug 23",
+            "sales": 16688,
+            "transactions": 945,
+            "newMembers": 287,
+            "isPrediction": false
+          },
+          {
+            "month": "Sep 23",
+            "sales": 14749,
+            "transactions": 786,
+            "newMembers": 198,
+            "isPrediction": false
+          },
+          {
+            "month": "Oct 23",
+            "sales": 11309,
+            "transactions": 710,
+            "newMembers": 171,
+            "isPrediction": false
+          },
+          {
+            "month": "Nov 23",
+            "sales": 11201,
+            "transactions": 570,
+            "newMembers": 163,
+            "isPrediction": false
+          },
+          {
+            "month": "Dec 23",
+            "sales": 10206,
+            "transactions": 509,
+            "newMembers": 154,
+            "isPrediction": false
+          },
+          {
+            "month": "Jan 24",
+            "sales": 11725,
+            "transactions": 576,
+            "newMembers": 194,
+            "isPrediction": false
+          },
+          {
+            "month": "Feb 24",
+            "sales": 10730,
+            "transactions": 542,
+            "newMembers": 172,
+            "isPrediction": false
+          },
+          {
+            "month": "Mar 24",
+            "sales": 9422,
+            "transactions": 453,
+            "newMembers": 144,
+            "isPrediction": false
+          },
+          {
+            "month": "Apr 24",
+            "sales": 10147,
+            "transactions": 486,
+            "newMembers": 154,
+            "isPrediction": false
+          },
+          {
+            "month": "May 24",
+            "sales": 14014,
+            "transactions": 748,
+            "newMembers": 237,
+            "isPrediction": false
+          },
+          {
+            "month": "Jun 24",
+            "sales": 12152,
+            "transactions": 651,
+            "newMembers": 203,
+            "isPrediction": false
+          },
+          {
+            "month": "Jul 24",
+            "sales": 17932,
+            "transactions": 878,
+            "newMembers": 306,
+            "isPrediction": false
+          },
+          {
+            "month": "Aug 24",
+            "sales": 15048,
+            "transactions": 806,
+            "newMembers": 272,
+            "isPrediction": false
+          },
+          {
+            "month": "Sep 24",
+            "sales": 14278,
+            "transactions": 684,
+            "newMembers": 218,
+            "isPrediction": false
+          },
+          {
+            "month": "Oct 24",
+            "sales": 13455,
+            "transactions": 580,
+            "newMembers": 165,
+            "isPrediction": false
+          },
+          {
+            "month": "Nov 24",
+            "sales": 9314,
+            "transactions": 496,
+            "newMembers": 141,
+            "isPrediction": false
+          },
+          {
+            "month": "Dec 24",
+            "sales": 4509,
+            "transactions": 0,
+            "newMembers": 0,
+            "isPrediction": true,
+            "actualSales": 11234
+          }
+        ]
+      }
+    },
+    "timestamp": "2025-09-15T09:53:32.038Z"
+  },
+  {
+    "success": true,
+    "analysis": {
+      "trainingPeriod": {
+        "description": "January 2023 - November 2024",
+        "dataPoints": 23,
+        "totalSales": 276706912,
+        "avgMonthlySales": 12030735
+      },
+      "prediction": {
+        "targetMonth": "December 2024",
+        "predictedSales": 3137221,
+        "formattedPrediction": "PKR 3,137,221",
+        "confidence": 0.7,
+        "adjustmentFactor": 0.8075,
+        "model": "Optimized XGBoost Regression"
+      },
+      "actualResults": {
+        "actualSales": 11234122,
+        "formattedActual": "PKR 11,234,122",
+        "transactionCount": 544,
+        "avgTransactionValue": 20651,
+        "newMemberCount": 156,
+        "cashRatio": 0.36942097759664005,
+        "cardRatio": 0.63057902240336
+      },
+      "comparison": {
+        "predictionAccuracy": 27.92582277457909,
+        "absoluteError": 8096901,
+        "percentageError": 72.07417722542091,
+        "goalAchieved": true
+      },
+      "modelPerformance": {
+        "accuracy": 0,
+        "rmse": 584706,
+        "mae": 448146,
+        "r2": 0,
+        "mape": 181.9,
+        "sampleSize": 558,
+        "featureImportance": {
+          "sales_lag_1": 0.0030132210341658043,
+          "sales_lag_2": 0.00125197337190916,
+          "sales_lag_3": 0.0007639125818045019,
+          "sales_lag_4": 0.0020778360062099367,
+          "sales_lag_5": 0.0029491471082311424,
+          "sales_lag_6": 0.00177755697908198,
+          "sales_lag_7": 0.0011072464890792967,
+          "ma_3_day": 0.003845104409304682,
+          "ma_7_day": 0.0020009729013280553,
+          "ma_14_day": 0.003328991180868734,
+          "ma_30_day": 0.014920189493303794,
+          "ema_3_day": 0.0019667441085151416,
+          "ema_7_day": 0.0035167167538916653,
+          "ema_14_day": 0.01251084244336249,
+          "day_of_week": 0.07393241018488822,
+          "day_of_month": 0.07407834505485167,
+          "month": 0.028398926530341772,
+          "year": 0.00037467171032346225,
+          "quarter": 0.0038254513563246418,
+          "is_weekend": 0.3280051569090231,
+          "is_month_start": 0.00011369730086820033,
+          "is_month_end": 0.00440523921417369,
+          "is_quarter_end": 0.0001322195128950101,
+          "transaction_count": 0.024211361630971606,
+          "avg_transaction_value": 0.06555598335861006,
+          "new_member_count": 0.013729588922606357,
+          "new_member_ratio": 0.0026383429542183212,
+          "cash_ratio": 0.001641481447349897,
+          "card_ratio": 0.0003923020953796495,
+          "membership_duration_avg": 0.0025032315074175917,
+          "weekly_seasonality_sin": 0.008808471406485862,
+          "weekly_seasonality_cos": 0.11706045666207325,
+          "monthly_seasonality_sin": 0.0007173558550720849,
+          "monthly_seasonality_cos": 0.0010005942452953078,
+          "yearly_seasonality_sin": 0.002348294570181081,
+          "yearly_seasonality_cos": 0.0013607303152728951,
+          "volatility_7_day": 0.000856543354899771,
+          "volatility_30_day": 0.0027616622168491643,
+          "trend_7_day": 0.0006810575418528431,
+          "trend_30_day": 0.0028401142041843777,
+          "sales_percentile_rank": 0.18039525420281952,
+          "transaction_intensity": 0.0022006008737141904
+        }
+      },
+      "modelInsights": {
+        "topFeatures": [
+          "is_weekend",
+          "sales_percentile_rank",
+          "weekly_seasonality_cos",
+          "day_of_month",
+          "day_of_week"
+        ],
+        "seasonalPattern": [
+          11725300,
+          10729893,
+          9421790,
+          10147256,
+          14014126,
+          12151777,
+          17932080,
+          15047690,
+          14278106,
+          13455466,
+          9314375,
+          10206420
+        ],
+        "trendDirection": "increasing",
+        "volatility": 23.3
+      },
+      "monthlyTrends": [
+        {
+          "month": "2023-01",
+          "year": 2023,
+          "sales": 10333100,
+          "formattedSales": "PKR 10,333,100",
+          "transactions": 721,
+          "avgValue": 14332,
+          "newMembers": 188,
+          "cashRatio": 45.4,
+          "cardRatio": 54.6
+        },
+        {
+          "month": "2023-02",
+          "year": 2023,
+          "sales": 10425750,
+          "formattedSales": "PKR 10,425,750",
+          "transactions": 695,
+          "avgValue": 15001,
+          "newMembers": 183,
+          "cashRatio": 53.2,
+          "cardRatio": 46.8
+        },
+        {
+          "month": "2023-03",
+          "year": 2023,
+          "sales": 8586025,
+          "formattedSales": "PKR 8,586,025",
+          "transactions": 664,
+          "avgValue": 12931,
+          "newMembers": 153,
+          "cashRatio": 46.8,
+          "cardRatio": 53.2
+        },
+        {
+          "month": "2023-04",
+          "year": 2023,
+          "sales": 5369200,
+          "formattedSales": "PKR 5,369,200",
+          "transactions": 407,
+          "avgValue": 13192,
+          "newMembers": 96,
+          "cashRatio": 53.4,
+          "cardRatio": 46.6
+        },
+        {
+          "month": "2023-05",
+          "year": 2023,
+          "sales": 15249902,
+          "formattedSales": "PKR 15,249,902",
+          "transactions": 1006,
+          "avgValue": 15159,
+          "newMembers": 262,
+          "cashRatio": 46.5,
+          "cardRatio": 53.5
+        },
+        {
+          "month": "2023-06",
+          "year": 2023,
+          "sales": 12496800,
+          "formattedSales": "PKR 12,496,800",
+          "transactions": 855,
+          "avgValue": 14616,
+          "newMembers": 212,
+          "cashRatio": 43.9,
+          "cardRatio": 56.1
+        },
+        {
+          "month": "2023-07",
+          "year": 2023,
+          "sales": 11874517,
+          "formattedSales": "PKR 11,874,517",
+          "transactions": 699,
+          "avgValue": 16988,
+          "newMembers": 206,
+          "cashRatio": 48.5,
+          "cardRatio": 51.5
+        },
+        {
+          "month": "2023-08",
+          "year": 2023,
+          "sales": 16687686,
+          "formattedSales": "PKR 16,687,686",
+          "transactions": 945,
+          "avgValue": 17659,
+          "newMembers": 287,
+          "cashRatio": 41.7,
+          "cardRatio": 58.3
+        },
+        {
+          "month": "2023-09",
+          "year": 2023,
+          "sales": 14748966,
+          "formattedSales": "PKR 14,748,966",
+          "transactions": 786,
+          "avgValue": 18765,
+          "newMembers": 198,
+          "cashRatio": 40.1,
+          "cardRatio": 59.9
+        },
+        {
+          "month": "2023-10",
+          "year": 2023,
+          "sales": 11309216,
+          "formattedSales": "PKR 11,309,216",
+          "transactions": 710,
+          "avgValue": 15928,
+          "newMembers": 171,
+          "cashRatio": 43.5,
+          "cardRatio": 56.5
+        },
+        {
+          "month": "2023-11",
+          "year": 2023,
+          "sales": 11201471,
+          "formattedSales": "PKR 11,201,471",
+          "transactions": 570,
+          "avgValue": 19652,
+          "newMembers": 163,
+          "cashRatio": 42.6,
+          "cardRatio": 57.4
+        },
+        {
+          "month": "2023-12",
+          "year": 2023,
+          "sales": 10206420,
+          "formattedSales": "PKR 10,206,420",
+          "transactions": 509,
+          "avgValue": 20052,
+          "newMembers": 154,
+          "cashRatio": 38,
+          "cardRatio": 62
+        },
+        {
+          "month": "2024-01",
+          "year": 2024,
+          "sales": 11725300,
+          "formattedSales": "PKR 11,725,300",
+          "transactions": 576,
+          "avgValue": 20356,
+          "newMembers": 194,
+          "cashRatio": 37.5,
+          "cardRatio": 62.5
+        },
+        {
+          "month": "2024-02",
+          "year": 2024,
+          "sales": 10729893,
+          "formattedSales": "PKR 10,729,893",
+          "transactions": 542,
+          "avgValue": 19797,
+          "newMembers": 172,
+          "cashRatio": 35.6,
+          "cardRatio": 64.4
+        },
+        {
+          "month": "2024-03",
+          "year": 2024,
+          "sales": 9421790,
+          "formattedSales": "PKR 9,421,790",
+          "transactions": 453,
+          "avgValue": 20799,
+          "newMembers": 144,
+          "cashRatio": 38.1,
+          "cardRatio": 61.9
+        },
+        {
+          "month": "2024-04",
+          "year": 2024,
+          "sales": 10147256,
+          "formattedSales": "PKR 10,147,256",
+          "transactions": 486,
+          "avgValue": 20879,
+          "newMembers": 154,
+          "cashRatio": 40.3,
+          "cardRatio": 59.7
+        },
+        {
+          "month": "2024-05",
+          "year": 2024,
+          "sales": 14014126,
+          "formattedSales": "PKR 14,014,126",
+          "transactions": 748,
+          "avgValue": 18735,
+          "newMembers": 237,
+          "cashRatio": 39,
+          "cardRatio": 61
+        },
+        {
+          "month": "2024-06",
+          "year": 2024,
+          "sales": 12151777,
+          "formattedSales": "PKR 12,151,777",
+          "transactions": 651,
+          "avgValue": 18666,
+          "newMembers": 203,
+          "cashRatio": 34.8,
+          "cardRatio": 65.2
+        },
+        {
+          "month": "2024-07",
+          "year": 2024,
+          "sales": 17932080,
+          "formattedSales": "PKR 17,932,080",
+          "transactions": 878,
+          "avgValue": 20424,
+          "newMembers": 306,
+          "cashRatio": 31.8,
+          "cardRatio": 68.2
+        },
+        {
+          "month": "2024-08",
+          "year": 2024,
+          "sales": 15047690,
+          "formattedSales": "PKR 15,047,690",
+          "transactions": 806,
+          "avgValue": 18670,
+          "newMembers": 272,
+          "cashRatio": 30.3,
+          "cardRatio": 69.7
+        },
+        {
+          "month": "2024-09",
+          "year": 2024,
+          "sales": 14278106,
+          "formattedSales": "PKR 14,278,106",
+          "transactions": 684,
+          "avgValue": 20874,
+          "newMembers": 218,
+          "cashRatio": 26.4,
+          "cardRatio": 73.6
+        },
+        {
+          "month": "2024-10",
+          "year": 2024,
+          "sales": 13455466,
+          "formattedSales": "PKR 13,455,466",
+          "transactions": 580,
+          "avgValue": 23199,
+          "newMembers": 165,
+          "cashRatio": 33.7,
+          "cardRatio": 66.3
+        },
+        {
+          "month": "2024-11",
+          "year": 2024,
+          "sales": 9314375,
+          "formattedSales": "PKR 9,314,375",
+          "transactions": 496,
+          "avgValue": 18779,
+          "newMembers": 141,
+          "cashRatio": 34.9,
+          "cardRatio": 65.1
+        }
+      ],
+      "visualizationData": {
+        "actualVsPredicted": {
+          "actual": 11234122,
+          "predicted": 3137221,
+          "accuracy": 27.92582277457909,
+          "error": 72.07417722542091,
+          "goalAchieved": true
+        },
+        "monthlyChart": [
+          {
+            "month": "Jan 23",
+            "sales": 10333,
+            "transactions": 721,
+            "newMembers": 188,
+            "isPrediction": false
+          },
+          {
+            "month": "Feb 23",
+            "sales": 10426,
+            "transactions": 695,
+            "newMembers": 183,
+            "isPrediction": false
+          },
+          {
+            "month": "Mar 23",
+            "sales": 8586,
+            "transactions": 664,
+            "newMembers": 153,
+            "isPrediction": false
+          },
+          {
+            "month": "Apr 23",
+            "sales": 5369,
+            "transactions": 407,
+            "newMembers": 96,
+            "isPrediction": false
+          },
+          {
+            "month": "May 23",
+            "sales": 15250,
+            "transactions": 1006,
+            "newMembers": 262,
+            "isPrediction": false
+          },
+          {
+            "month": "Jun 23",
+            "sales": 12497,
+            "transactions": 855,
+            "newMembers": 212,
+            "isPrediction": false
+          },
+          {
+            "month": "Jul 23",
+            "sales": 11875,
+            "transactions": 699,
+            "newMembers": 206,
+            "isPrediction": false
+          },
+          {
+            "month": "Aug 23",
+            "sales": 16688,
+            "transactions": 945,
+            "newMembers": 287,
+            "isPrediction": false
+          },
+          {
+            "month": "Sep 23",
+            "sales": 14749,
+            "transactions": 786,
+            "newMembers": 198,
+            "isPrediction": false
+          },
+          {
+            "month": "Oct 23",
+            "sales": 11309,
+            "transactions": 710,
+            "newMembers": 171,
+            "isPrediction": false
+          },
+          {
+            "month": "Nov 23",
+            "sales": 11201,
+            "transactions": 570,
+            "newMembers": 163,
+            "isPrediction": false
+          },
+          {
+            "month": "Dec 23",
+            "sales": 10206,
+            "transactions": 509,
+            "newMembers": 154,
+            "isPrediction": false
+          },
+          {
+            "month": "Jan 24",
+            "sales": 11725,
+            "transactions": 576,
+            "newMembers": 194,
+            "isPrediction": false
+          },
+          {
+            "month": "Feb 24",
+            "sales": 10730,
+            "transactions": 542,
+            "newMembers": 172,
+            "isPrediction": false
+          },
+          {
+            "month": "Mar 24",
+            "sales": 9422,
+            "transactions": 453,
+            "newMembers": 144,
+            "isPrediction": false
+          },
+          {
+            "month": "Apr 24",
+            "sales": 10147,
+            "transactions": 486,
+            "newMembers": 154,
+            "isPrediction": false
+          },
+          {
+            "month": "May 24",
+            "sales": 14014,
+            "transactions": 748,
+            "newMembers": 237,
+            "isPrediction": false
+          },
+          {
+            "month": "Jun 24",
+            "sales": 12152,
+            "transactions": 651,
+            "newMembers": 203,
+            "isPrediction": false
+          },
+          {
+            "month": "Jul 24",
+            "sales": 17932,
+            "transactions": 878,
+            "newMembers": 306,
+            "isPrediction": false
+          },
+          {
+            "month": "Aug 24",
+            "sales": 15048,
+            "transactions": 806,
+            "newMembers": 272,
+            "isPrediction": false
+          },
+          {
+            "month": "Sep 24",
+            "sales": 14278,
+            "transactions": 684,
+            "newMembers": 218,
+            "isPrediction": false
+          },
+          {
+            "month": "Oct 24",
+            "sales": 13455,
+            "transactions": 580,
+            "newMembers": 165,
+            "isPrediction": false
+          },
+          {
+            "month": "Nov 24",
+            "sales": 9314,
+            "transactions": 496,
+            "newMembers": 141,
+            "isPrediction": false
+          },
+          {
+            "month": "Dec 24",
+            "sales": 3137,
+            "transactions": 0,
+            "newMembers": 0,
+            "isPrediction": true,
+            "actualSales": 11234
+          }
+        ]
+      }
+    },
+    "timestamp": "2025-09-15T09:59:28.365Z"
+  },
+  {
+    "success": true,
+    "analysis": {
+      "trainingPeriod": {
+        "description": "January 2023 - November 2024",
+        "dataPoints": 23,
+        "totalSales": 276706912,
+        "avgMonthlySales": 12030735
+      },
+      "prediction": {
+        "targetMonth": "December 2024",
+        "predictedSales": 4888020,
+        "formattedPrediction": "PKR 4,888,020",
+        "confidence": 0.7,
+        "adjustmentFactor": 0.8075,
+        "model": "Optimized XGBoost Regression"
+      },
+      "actualResults": {
+        "actualSales": 11234122,
+        "formattedActual": "PKR 11,234,122",
+        "transactionCount": 544,
+        "avgTransactionValue": 20651,
+        "newMemberCount": 156,
+        "cashRatio": 0.36942097759664005,
+        "cardRatio": 0.63057902240336
+      },
+      "comparison": {
+        "predictionAccuracy": 43.510476386138585,
+        "absoluteError": 6346102,
+        "percentageError": 56.489523613861415,
+        "goalAchieved": true
+      },
+      "modelPerformance": {
+        "accuracy": 0,
+        "rmse": 596970,
+        "mae": 460924,
+        "r2": 0,
+        "mape": 194,
+        "sampleSize": 558,
+        "featureImportance": {
+          "sales_lag_1": 0.0020791712375393305,
+          "sales_lag_2": 0.0020559132521820217,
+          "sales_lag_3": 0.0009402613693180614,
+          "sales_lag_4": 0.0033257878062629836,
+          "sales_lag_5": 0.0026522715169249797,
+          "sales_lag_6": 0.0013700775501690819,
+          "sales_lag_7": 0.0021707927807082575,
+          "ma_3_day": 0.0019509881180602962,
+          "ma_7_day": 0.0010997847568055847,
+          "ma_14_day": 0.0006988546937593402,
+          "ma_30_day": 0.00654236128380344,
+          "ema_3_day": 0.011710013767093014,
+          "ema_7_day": 0.00850136266319368,
+          "ema_14_day": 0.001229939144684292,
+          "day_of_week": 0.07882701120479119,
+          "day_of_month": 0.06557281311006613,
+          "month": 0.003009936567470904,
+          "year": 0.0002923903369984955,
+          "quarter": 0.0007190481267890418,
+          "is_weekend": 0.18540005274574878,
+          "is_month_start": 0.00018443624451986736,
+          "is_month_end": 0.0019710994814558774,
+          "is_quarter_end": 0.0007555218156168841,
+          "transaction_count": 0.017284860239606178,
+          "avg_transaction_value": 0.06410645511716334,
+          "new_member_count": 0.07934283985220009,
+          "new_member_ratio": 0.007029076350951312,
+          "cash_ratio": 0.0015986300281299677,
+          "card_ratio": 0.0004651111178464311,
+          "membership_duration_avg": 0.001305452171529925,
+          "weekly_seasonality_sin": 0.009977777179349116,
+          "weekly_seasonality_cos": 0.09254472983959049,
+          "monthly_seasonality_sin": 0.0027881570509437448,
+          "monthly_seasonality_cos": 0.001791196507481577,
+          "yearly_seasonality_sin": 0.007627820821544246,
+          "yearly_seasonality_cos": 0.0014636847287511922,
+          "volatility_7_day": 0.003223120959007574,
+          "volatility_30_day": 0.0015548249070475278,
+          "trend_7_day": 0.0010258485879216894,
+          "trend_30_day": 0.0022239302675607663,
+          "sales_percentile_rank": 0.3177741025358203,
+          "transaction_intensity": 0.0038124921635929554
+        }
+      },
+      "modelInsights": {
+        "topFeatures": [
+          "sales_percentile_rank",
+          "is_weekend",
+          "weekly_seasonality_cos",
+          "new_member_count",
+          "day_of_week"
+        ],
+        "seasonalPattern": [
+          11725300,
+          10729893,
+          9421790,
+          10147256,
+          14014126,
+          12151777,
+          17932080,
+          15047690,
+          14278106,
+          13455466,
+          9314375,
+          10206420
+        ],
+        "trendDirection": "increasing",
+        "volatility": 23.3
+      },
+      "monthlyTrends": [
+        {
+          "month": "2023-01",
+          "year": 2023,
+          "sales": 10333100,
+          "formattedSales": "PKR 10,333,100",
+          "transactions": 721,
+          "avgValue": 14332,
+          "newMembers": 188,
+          "cashRatio": 45.4,
+          "cardRatio": 54.6
+        },
+        {
+          "month": "2023-02",
+          "year": 2023,
+          "sales": 10425750,
+          "formattedSales": "PKR 10,425,750",
+          "transactions": 695,
+          "avgValue": 15001,
+          "newMembers": 183,
+          "cashRatio": 53.2,
+          "cardRatio": 46.8
+        },
+        {
+          "month": "2023-03",
+          "year": 2023,
+          "sales": 8586025,
+          "formattedSales": "PKR 8,586,025",
+          "transactions": 664,
+          "avgValue": 12931,
+          "newMembers": 153,
+          "cashRatio": 46.8,
+          "cardRatio": 53.2
+        },
+        {
+          "month": "2023-04",
+          "year": 2023,
+          "sales": 5369200,
+          "formattedSales": "PKR 5,369,200",
+          "transactions": 407,
+          "avgValue": 13192,
+          "newMembers": 96,
+          "cashRatio": 53.4,
+          "cardRatio": 46.6
+        },
+        {
+          "month": "2023-05",
+          "year": 2023,
+          "sales": 15249902,
+          "formattedSales": "PKR 15,249,902",
+          "transactions": 1006,
+          "avgValue": 15159,
+          "newMembers": 262,
+          "cashRatio": 46.5,
+          "cardRatio": 53.5
+        },
+        {
+          "month": "2023-06",
+          "year": 2023,
+          "sales": 12496800,
+          "formattedSales": "PKR 12,496,800",
+          "transactions": 855,
+          "avgValue": 14616,
+          "newMembers": 212,
+          "cashRatio": 43.9,
+          "cardRatio": 56.1
+        },
+        {
+          "month": "2023-07",
+          "year": 2023,
+          "sales": 11874517,
+          "formattedSales": "PKR 11,874,517",
+          "transactions": 699,
+          "avgValue": 16988,
+          "newMembers": 206,
+          "cashRatio": 48.5,
+          "cardRatio": 51.5
+        },
+        {
+          "month": "2023-08",
+          "year": 2023,
+          "sales": 16687686,
+          "formattedSales": "PKR 16,687,686",
+          "transactions": 945,
+          "avgValue": 17659,
+          "newMembers": 287,
+          "cashRatio": 41.7,
+          "cardRatio": 58.3
+        },
+        {
+          "month": "2023-09",
+          "year": 2023,
+          "sales": 14748966,
+          "formattedSales": "PKR 14,748,966",
+          "transactions": 786,
+          "avgValue": 18765,
+          "newMembers": 198,
+          "cashRatio": 40.1,
+          "cardRatio": 59.9
+        },
+        {
+          "month": "2023-10",
+          "year": 2023,
+          "sales": 11309216,
+          "formattedSales": "PKR 11,309,216",
+          "transactions": 710,
+          "avgValue": 15928,
+          "newMembers": 171,
+          "cashRatio": 43.5,
+          "cardRatio": 56.5
+        },
+        {
+          "month": "2023-11",
+          "year": 2023,
+          "sales": 11201471,
+          "formattedSales": "PKR 11,201,471",
+          "transactions": 570,
+          "avgValue": 19652,
+          "newMembers": 163,
+          "cashRatio": 42.6,
+          "cardRatio": 57.4
+        },
+        {
+          "month": "2023-12",
+          "year": 2023,
+          "sales": 10206420,
+          "formattedSales": "PKR 10,206,420",
+          "transactions": 509,
+          "avgValue": 20052,
+          "newMembers": 154,
+          "cashRatio": 38,
+          "cardRatio": 62
+        },
+        {
+          "month": "2024-01",
+          "year": 2024,
+          "sales": 11725300,
+          "formattedSales": "PKR 11,725,300",
+          "transactions": 576,
+          "avgValue": 20356,
+          "newMembers": 194,
+          "cashRatio": 37.5,
+          "cardRatio": 62.5
+        },
+        {
+          "month": "2024-02",
+          "year": 2024,
+          "sales": 10729893,
+          "formattedSales": "PKR 10,729,893",
+          "transactions": 542,
+          "avgValue": 19797,
+          "newMembers": 172,
+          "cashRatio": 35.6,
+          "cardRatio": 64.4
+        },
+        {
+          "month": "2024-03",
+          "year": 2024,
+          "sales": 9421790,
+          "formattedSales": "PKR 9,421,790",
+          "transactions": 453,
+          "avgValue": 20799,
+          "newMembers": 144,
+          "cashRatio": 38.1,
+          "cardRatio": 61.9
+        },
+        {
+          "month": "2024-04",
+          "year": 2024,
+          "sales": 10147256,
+          "formattedSales": "PKR 10,147,256",
+          "transactions": 486,
+          "avgValue": 20879,
+          "newMembers": 154,
+          "cashRatio": 40.3,
+          "cardRatio": 59.7
+        },
+        {
+          "month": "2024-05",
+          "year": 2024,
+          "sales": 14014126,
+          "formattedSales": "PKR 14,014,126",
+          "transactions": 748,
+          "avgValue": 18735,
+          "newMembers": 237,
+          "cashRatio": 39,
+          "cardRatio": 61
+        },
+        {
+          "month": "2024-06",
+          "year": 2024,
+          "sales": 12151777,
+          "formattedSales": "PKR 12,151,777",
+          "transactions": 651,
+          "avgValue": 18666,
+          "newMembers": 203,
+          "cashRatio": 34.8,
+          "cardRatio": 65.2
+        },
+        {
+          "month": "2024-07",
+          "year": 2024,
+          "sales": 17932080,
+          "formattedSales": "PKR 17,932,080",
+          "transactions": 878,
+          "avgValue": 20424,
+          "newMembers": 306,
+          "cashRatio": 31.8,
+          "cardRatio": 68.2
+        },
+        {
+          "month": "2024-08",
+          "year": 2024,
+          "sales": 15047690,
+          "formattedSales": "PKR 15,047,690",
+          "transactions": 806,
+          "avgValue": 18670,
+          "newMembers": 272,
+          "cashRatio": 30.3,
+          "cardRatio": 69.7
+        },
+        {
+          "month": "2024-09",
+          "year": 2024,
+          "sales": 14278106,
+          "formattedSales": "PKR 14,278,106",
+          "transactions": 684,
+          "avgValue": 20874,
+          "newMembers": 218,
+          "cashRatio": 26.4,
+          "cardRatio": 73.6
+        },
+        {
+          "month": "2024-10",
+          "year": 2024,
+          "sales": 13455466,
+          "formattedSales": "PKR 13,455,466",
+          "transactions": 580,
+          "avgValue": 23199,
+          "newMembers": 165,
+          "cashRatio": 33.7,
+          "cardRatio": 66.3
+        },
+        {
+          "month": "2024-11",
+          "year": 2024,
+          "sales": 9314375,
+          "formattedSales": "PKR 9,314,375",
+          "transactions": 496,
+          "avgValue": 18779,
+          "newMembers": 141,
+          "cashRatio": 34.9,
+          "cardRatio": 65.1
+        }
+      ],
+      "visualizationData": {
+        "actualVsPredicted": {
+          "actual": 11234122,
+          "predicted": 4888020,
+          "accuracy": 43.510476386138585,
+          "error": 56.489523613861415,
+          "goalAchieved": true
+        },
+        "monthlyChart": [
+          {
+            "month": "Jan 23",
+            "sales": 10333,
+            "transactions": 721,
+            "newMembers": 188,
+            "isPrediction": false
+          },
+          {
+            "month": "Feb 23",
+            "sales": 10426,
+            "transactions": 695,
+            "newMembers": 183,
+            "isPrediction": false
+          },
+          {
+            "month": "Mar 23",
+            "sales": 8586,
+            "transactions": 664,
+            "newMembers": 153,
+            "isPrediction": false
+          },
+          {
+            "month": "Apr 23",
+            "sales": 5369,
+            "transactions": 407,
+            "newMembers": 96,
+            "isPrediction": false
+          },
+          {
+            "month": "May 23",
+            "sales": 15250,
+            "transactions": 1006,
+            "newMembers": 262,
+            "isPrediction": false
+          },
+          {
+            "month": "Jun 23",
+            "sales": 12497,
+            "transactions": 855,
+            "newMembers": 212,
+            "isPrediction": false
+          },
+          {
+            "month": "Jul 23",
+            "sales": 11875,
+            "transactions": 699,
+            "newMembers": 206,
+            "isPrediction": false
+          },
+          {
+            "month": "Aug 23",
+            "sales": 16688,
+            "transactions": 945,
+            "newMembers": 287,
+            "isPrediction": false
+          },
+          {
+            "month": "Sep 23",
+            "sales": 14749,
+            "transactions": 786,
+            "newMembers": 198,
+            "isPrediction": false
+          },
+          {
+            "month": "Oct 23",
+            "sales": 11309,
+            "transactions": 710,
+            "newMembers": 171,
+            "isPrediction": false
+          },
+          {
+            "month": "Nov 23",
+            "sales": 11201,
+            "transactions": 570,
+            "newMembers": 163,
+            "isPrediction": false
+          },
+          {
+            "month": "Dec 23",
+            "sales": 10206,
+            "transactions": 509,
+            "newMembers": 154,
+            "isPrediction": false
+          },
+          {
+            "month": "Jan 24",
+            "sales": 11725,
+            "transactions": 576,
+            "newMembers": 194,
+            "isPrediction": false
+          },
+          {
+            "month": "Feb 24",
+            "sales": 10730,
+            "transactions": 542,
+            "newMembers": 172,
+            "isPrediction": false
+          },
+          {
+            "month": "Mar 24",
+            "sales": 9422,
+            "transactions": 453,
+            "newMembers": 144,
+            "isPrediction": false
+          },
+          {
+            "month": "Apr 24",
+            "sales": 10147,
+            "transactions": 486,
+            "newMembers": 154,
+            "isPrediction": false
+          },
+          {
+            "month": "May 24",
+            "sales": 14014,
+            "transactions": 748,
+            "newMembers": 237,
+            "isPrediction": false
+          },
+          {
+            "month": "Jun 24",
+            "sales": 12152,
+            "transactions": 651,
+            "newMembers": 203,
+            "isPrediction": false
+          },
+          {
+            "month": "Jul 24",
+            "sales": 17932,
+            "transactions": 878,
+            "newMembers": 306,
+            "isPrediction": false
+          },
+          {
+            "month": "Aug 24",
+            "sales": 15048,
+            "transactions": 806,
+            "newMembers": 272,
+            "isPrediction": false
+          },
+          {
+            "month": "Sep 24",
+            "sales": 14278,
+            "transactions": 684,
+            "newMembers": 218,
+            "isPrediction": false
+          },
+          {
+            "month": "Oct 24",
+            "sales": 13455,
+            "transactions": 580,
+            "newMembers": 165,
+            "isPrediction": false
+          },
+          {
+            "month": "Nov 24",
+            "sales": 9314,
+            "transactions": 496,
+            "newMembers": 141,
+            "isPrediction": false
+          },
+          {
+            "month": "Dec 24",
+            "sales": 4888,
+            "transactions": 0,
+            "newMembers": 0,
+            "isPrediction": true,
+            "actualSales": 11234
+          }
+        ]
+      }
+    },
+    "timestamp": "2025-09-15T10:06:02.290Z"
+  }
+]

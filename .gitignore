@@ -1,0 +1,60 @@
+### Node / JavaScript
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnp/
+.pnp.js
+
+### Next.js / Build
+.next/
+out/
+build/
+dist/
+.vercel/
+.vercel_build_output/
+
+### Environment
+.env
+.env.local
+.env.*.local
+
+### Caches, logs, and temp
+.cache/
+cache/
+coverage/
+logs/
+*.log
+*.log.*
+tmp/
+temp/
+
+### Editors & IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+
+### OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+### TypeScript
+*.tsbuildinfo
+
+### Python virtualenvs / bytecode
+venv/
+env/
+__pycache__/
+*.pyc
+
+### Misc
+coverage/
+*.sqlite
+*.sqlite3
+
+# If you want to ignore large data, uncomment these lines:
+# /data/
+# /Dataset/
+# /reports/

@@ -1,0 +1,1112 @@
+[
+  {
+    "success": true,
+    "analysis": {
+      "trainingPeriod": {
+        "description": "January 2023 - November 2024",
+        "dataPoints": 23,
+        "totalSales": 276706912,
+        "avgMonthlySales": 12030735
+      },
+      "prediction": {
+        "targetMonth": "December 2024",
+        "predictedSales": 13451937,
+        "formattedPrediction": "PKR 13,451,937",
+        "confidence": 0.7,
+        "model": "XGBoost Regression"
+      },
+      "actualResults": {
+        "actualSales": 11234122,
+        "formattedActual": "PKR 11,234,122",
+        "transactionCount": 544,
+        "avgTransactionValue": 20651
+      },
+      "comparison": {
+        "predictionAccuracy": 80.25822578747142,
+        "absoluteError": 2217815,
+        "percentageError": 19.741774212528583
+      },
+      "modelPerformance": {
+        "rmse": 278663,
+        "mae": 213647,
+        "r2": 0.0056,
+        "sampleSize": 581
+      },
+      "monthlyTrends": [
+        {
+          "month": "2023-01",
+          "year": 2023,
+          "sales": 10333100,
+          "formattedSales": "PKR 10,333,100",
+          "transactions": 721,
+          "avgValue": 14332
+        },
+        {
+          "month": "2023-02",
+          "year": 2023,
+          "sales": 10425750,
+          "formattedSales": "PKR 10,425,750",
+          "transactions": 695,
+          "avgValue": 15001
+        },
+        {
+          "month": "2023-03",
+          "year": 2023,
+          "sales": 8586025,
+          "formattedSales": "PKR 8,586,025",
+          "transactions": 664,
+          "avgValue": 12931
+        },
+        {
+          "month": "2023-04",
+          "year": 2023,
+          "sales": 5369200,
+          "formattedSales": "PKR 5,369,200",
+          "transactions": 407,
+          "avgValue": 13192
+        },
+        {
+          "month": "2023-05",
+          "year": 2023,
+          "sales": 15249902,
+          "formattedSales": "PKR 15,249,902",
+          "transactions": 1006,
+          "avgValue": 15159
+        },
+        {
+          "month": "2023-06",
+          "year": 2023,
+          "sales": 12496800,
+          "formattedSales": "PKR 12,496,800",
+          "transactions": 855,
+          "avgValue": 14616
+        },
+        {
+          "month": "2023-07",
+          "year": 2023,
+          "sales": 11874517,
+          "formattedSales": "PKR 11,874,517",
+          "transactions": 699,
+          "avgValue": 16988
+        },
+        {
+          "month": "2023-08",
+          "year": 2023,
+          "sales": 16687686,
+          "formattedSales": "PKR 16,687,686",
+          "transactions": 945,
+          "avgValue": 17659
+        },
+        {
+          "month": "2023-09",
+          "year": 2023,
+          "sales": 14748966,
+          "formattedSales": "PKR 14,748,966",
+          "transactions": 786,
+          "avgValue": 18765
+        },
+        {
+          "month": "2023-10",
+          "year": 2023,
+          "sales": 11309216,
+          "formattedSales": "PKR 11,309,216",
+          "transactions": 710,
+          "avgValue": 15928
+        },
+        {
+          "month": "2023-11",
+          "year": 2023,
+          "sales": 11201471,
+          "formattedSales": "PKR 11,201,471",
+          "transactions": 570,
+          "avgValue": 19652
+        },
+        {
+          "month": "2023-12",
+          "year": 2023,
+          "sales": 10206420,
+          "formattedSales": "PKR 10,206,420",
+          "transactions": 509,
+          "avgValue": 20052
+        },
+        {
+          "month": "2024-01",
+          "year": 2024,
+          "sales": 11725300,
+          "formattedSales": "PKR 11,725,300",
+          "transactions": 576,
+          "avgValue": 20356
+        },
+        {
+          "month": "2024-02",
+          "year": 2024,
+          "sales": 10729893,
+          "formattedSales": "PKR 10,729,893",
+          "transactions": 542,
+          "avgValue": 19797
+        },
+        {
+          "month": "2024-03",
+          "year": 2024,
+          "sales": 9421790,
+          "formattedSales": "PKR 9,421,790",
+          "transactions": 453,
+          "avgValue": 20799
+        },
+        {
+          "month": "2024-04",
+          "year": 2024,
+          "sales": 10147256,
+          "formattedSales": "PKR 10,147,256",
+          "transactions": 486,
+          "avgValue": 20879
+        },
+        {
+          "month": "2024-05",
+          "year": 2024,
+          "sales": 14014126,
+          "formattedSales": "PKR 14,014,126",
+          "transactions": 748,
+          "avgValue": 18735
+        },
+        {
+          "month": "2024-06",
+          "year": 2024,
+          "sales": 12151777,
+          "formattedSales": "PKR 12,151,777",
+          "transactions": 651,
+          "avgValue": 18666
+        },
+        {
+          "month": "2024-07",
+          "year": 2024,
+          "sales": 17932080,
+          "formattedSales": "PKR 17,932,080",
+          "transactions": 878,
+          "avgValue": 20424
+        },
+        {
+          "month": "2024-08",
+          "year": 2024,
+          "sales": 15047690,
+          "formattedSales": "PKR 15,047,690",
+          "transactions": 806,
+          "avgValue": 18670
+        },
+        {
+          "month": "2024-09",
+          "year": 2024,
+          "sales": 14278106,
+          "formattedSales": "PKR 14,278,106",
+          "transactions": 684,
+          "avgValue": 20874
+        },
+        {
+          "month": "2024-10",
+          "year": 2024,
+          "sales": 13455466,
+          "formattedSales": "PKR 13,455,466",
+          "transactions": 580,
+          "avgValue": 23199
+        },
+        {
+          "month": "2024-11",
+          "year": 2024,
+          "sales": 9314375,
+          "formattedSales": "PKR 9,314,375",
+          "transactions": 496,
+          "avgValue": 18779
+        }
+      ]
+    },
+    "timestamp": "2025-12-18T03:30:06.853Z"
+  },
+  {
+    "success": true,
+    "analysis": {
+      "trainingPeriod": {
+        "description": "January 2023 - November 2024",
+        "dataPoints": 23,
+        "totalSales": 276706912,
+        "avgMonthlySales": 12030735
+      },
+      "prediction": {
+        "targetMonth": "December 2024",
+        "predictedSales": 13451937,
+        "formattedPrediction": "PKR 13,451,937",
+        "confidence": 0.7,
+        "model": "XGBoost Regression"
+      },
+      "actualResults": {
+        "actualSales": 11234122,
+        "formattedActual": "PKR 11,234,122",
+        "transactionCount": 544,
+        "avgTransactionValue": 20651
+      },
+      "comparison": {
+        "predictionAccuracy": 80.25822578747142,
+        "absoluteError": 2217815,
+        "percentageError": 19.741774212528583
+      },
+      "modelPerformance": {
+        "rmse": 279267,
+        "mae": 214111,
+        "r2": 0.0013,
+        "sampleSize": 581
+      },
+      "monthlyTrends": [
+        {
+          "month": "2023-01",
+          "year": 2023,
+          "sales": 10333100,
+          "formattedSales": "PKR 10,333,100",
+          "transactions": 721,
+          "avgValue": 14332
+        },
+        {
+          "month": "2023-02",
+          "year": 2023,
+          "sales": 10425750,
+          "formattedSales": "PKR 10,425,750",
+          "transactions": 695,
+          "avgValue": 15001
+        },
+        {
+          "month": "2023-03",
+          "year": 2023,
+          "sales": 8586025,
+          "formattedSales": "PKR 8,586,025",
+          "transactions": 664,
+          "avgValue": 12931
+        },
+        {
+          "month": "2023-04",
+          "year": 2023,
+          "sales": 5369200,
+          "formattedSales": "PKR 5,369,200",
+          "transactions": 407,
+          "avgValue": 13192
+        },
+        {
+          "month": "2023-05",
+          "year": 2023,
+          "sales": 15249902,
+          "formattedSales": "PKR 15,249,902",
+          "transactions": 1006,
+          "avgValue": 15159
+        },
+        {
+          "month": "2023-06",
+          "year": 2023,
+          "sales": 12496800,
+          "formattedSales": "PKR 12,496,800",
+          "transactions": 855,
+          "avgValue": 14616
+        },
+        {
+          "month": "2023-07",
+          "year": 2023,
+          "sales": 11874517,
+          "formattedSales": "PKR 11,874,517",
+          "transactions": 699,
+          "avgValue": 16988
+        },
+        {
+          "month": "2023-08",
+          "year": 2023,
+          "sales": 16687686,
+          "formattedSales": "PKR 16,687,686",
+          "transactions": 945,
+          "avgValue": 17659
+        },
+        {
+          "month": "2023-09",
+          "year": 2023,
+          "sales": 14748966,
+          "formattedSales": "PKR 14,748,966",
+          "transactions": 786,
+          "avgValue": 18765
+        },
+        {
+          "month": "2023-10",
+          "year": 2023,
+          "sales": 11309216,
+          "formattedSales": "PKR 11,309,216",
+          "transactions": 710,
+          "avgValue": 15928
+        },
+        {
+          "month": "2023-11",
+          "year": 2023,
+          "sales": 11201471,
+          "formattedSales": "PKR 11,201,471",
+          "transactions": 570,
+          "avgValue": 19652
+        },
+        {
+          "month": "2023-12",
+          "year": 2023,
+          "sales": 10206420,
+          "formattedSales": "PKR 10,206,420",
+          "transactions": 509,
+          "avgValue": 20052
+        },
+        {
+          "month": "2024-01",
+          "year": 2024,
+          "sales": 11725300,
+          "formattedSales": "PKR 11,725,300",
+          "transactions": 576,
+          "avgValue": 20356
+        },
+        {
+          "month": "2024-02",
+          "year": 2024,
+          "sales": 10729893,
+          "formattedSales": "PKR 10,729,893",
+          "transactions": 542,
+          "avgValue": 19797
+        },
+        {
+          "month": "2024-03",
+          "year": 2024,
+          "sales": 9421790,
+          "formattedSales": "PKR 9,421,790",
+          "transactions": 453,
+          "avgValue": 20799
+        },
+        {
+          "month": "2024-04",
+          "year": 2024,
+          "sales": 10147256,
+          "formattedSales": "PKR 10,147,256",
+          "transactions": 486,
+          "avgValue": 20879
+        },
+        {
+          "month": "2024-05",
+          "year": 2024,
+          "sales": 14014126,
+          "formattedSales": "PKR 14,014,126",
+          "transactions": 748,
+          "avgValue": 18735
+        },
+        {
+          "month": "2024-06",
+          "year": 2024,
+          "sales": 12151777,
+          "formattedSales": "PKR 12,151,777",
+          "transactions": 651,
+          "avgValue": 18666
+        },
+        {
+          "month": "2024-07",
+          "year": 2024,
+          "sales": 17932080,
+          "formattedSales": "PKR 17,932,080",
+          "transactions": 878,
+          "avgValue": 20424
+        },
+        {
+          "month": "2024-08",
+          "year": 2024,
+          "sales": 15047690,
+          "formattedSales": "PKR 15,047,690",
+          "transactions": 806,
+          "avgValue": 18670
+        },
+        {
+          "month": "2024-09",
+          "year": 2024,
+          "sales": 14278106,
+          "formattedSales": "PKR 14,278,106",
+          "transactions": 684,
+          "avgValue": 20874
+        },
+        {
+          "month": "2024-10",
+          "year": 2024,
+          "sales": 13455466,
+          "formattedSales": "PKR 13,455,466",
+          "transactions": 580,
+          "avgValue": 23199
+        },
+        {
+          "month": "2024-11",
+          "year": 2024,
+          "sales": 9314375,
+          "formattedSales": "PKR 9,314,375",
+          "transactions": 496,
+          "avgValue": 18779
+        }
+      ]
+    },
+    "timestamp": "2025-12-18T05:30:23.735Z"
+  },
+  {
+    "success": true,
+    "analysis": {
+      "trainingPeriod": {
+        "description": "January 2023 - November 2024",
+        "dataPoints": 23,
+        "totalSales": 276706912,
+        "avgMonthlySales": 12030735
+      },
+      "prediction": {
+        "targetMonth": "December 2024",
+        "predictedSales": 12744925,
+        "formattedPrediction": "PKR 12,744,925",
+        "confidence": 0.7,
+        "model": "XGBoost Regression"
+      },
+      "actualResults": {
+        "actualSales": 11234122,
+        "formattedActual": "PKR 11,234,122",
+        "transactionCount": 544,
+        "avgTransactionValue": 20651
+      },
+      "comparison": {
+        "predictionAccuracy": 86.55165931080329,
+        "absoluteError": 1510803,
+        "percentageError": 13.448340689196717
+      },
+      "modelPerformance": {
+        "rmse": 247646,
+        "mae": 197810,
+        "r2": 0.2147,
+        "sampleSize": 581
+      },
+      "monthlyTrends": [
+        {
+          "month": "2023-01",
+          "year": 2023,
+          "sales": 10333100,
+          "formattedSales": "PKR 10,333,100",
+          "transactions": 721,
+          "avgValue": 14332
+        },
+        {
+          "month": "2023-02",
+          "year": 2023,
+          "sales": 10425750,
+          "formattedSales": "PKR 10,425,750",
+          "transactions": 695,
+          "avgValue": 15001
+        },
+        {
+          "month": "2023-03",
+          "year": 2023,
+          "sales": 8586025,
+          "formattedSales": "PKR 8,586,025",
+          "transactions": 664,
+          "avgValue": 12931
+        },
+        {
+          "month": "2023-04",
+          "year": 2023,
+          "sales": 5369200,
+          "formattedSales": "PKR 5,369,200",
+          "transactions": 407,
+          "avgValue": 13192
+        },
+        {
+          "month": "2023-05",
+          "year": 2023,
+          "sales": 15249902,
+          "formattedSales": "PKR 15,249,902",
+          "transactions": 1006,
+          "avgValue": 15159
+        },
+        {
+          "month": "2023-06",
+          "year": 2023,
+          "sales": 12496800,
+          "formattedSales": "PKR 12,496,800",
+          "transactions": 855,
+          "avgValue": 14616
+        },
+        {
+          "month": "2023-07",
+          "year": 2023,
+          "sales": 11874517,
+          "formattedSales": "PKR 11,874,517",
+          "transactions": 699,
+          "avgValue": 16988
+        },
+        {
+          "month": "2023-08",
+          "year": 2023,
+          "sales": 16687686,
+          "formattedSales": "PKR 16,687,686",
+          "transactions": 945,
+          "avgValue": 17659
+        },
+        {
+          "month": "2023-09",
+          "year": 2023,
+          "sales": 14748966,
+          "formattedSales": "PKR 14,748,966",
+          "transactions": 786,
+          "avgValue": 18765
+        },
+        {
+          "month": "2023-10",
+          "year": 2023,
+          "sales": 11309216,
+          "formattedSales": "PKR 11,309,216",
+          "transactions": 710,
+          "avgValue": 15928
+        },
+        {
+          "month": "2023-11",
+          "year": 2023,
+          "sales": 11201471,
+          "formattedSales": "PKR 11,201,471",
+          "transactions": 570,
+          "avgValue": 19652
+        },
+        {
+          "month": "2023-12",
+          "year": 2023,
+          "sales": 10206420,
+          "formattedSales": "PKR 10,206,420",
+          "transactions": 509,
+          "avgValue": 20052
+        },
+        {
+          "month": "2024-01",
+          "year": 2024,
+          "sales": 11725300,
+          "formattedSales": "PKR 11,725,300",
+          "transactions": 576,
+          "avgValue": 20356
+        },
+        {
+          "month": "2024-02",
+          "year": 2024,
+          "sales": 10729893,
+          "formattedSales": "PKR 10,729,893",
+          "transactions": 542,
+          "avgValue": 19797
+        },
+        {
+          "month": "2024-03",
+          "year": 2024,
+          "sales": 9421790,
+          "formattedSales": "PKR 9,421,790",
+          "transactions": 453,
+          "avgValue": 20799
+        },
+        {
+          "month": "2024-04",
+          "year": 2024,
+          "sales": 10147256,
+          "formattedSales": "PKR 10,147,256",
+          "transactions": 486,
+          "avgValue": 20879
+        },
+        {
+          "month": "2024-05",
+          "year": 2024,
+          "sales": 14014126,
+          "formattedSales": "PKR 14,014,126",
+          "transactions": 748,
+          "avgValue": 18735
+        },
+        {
+          "month": "2024-06",
+          "year": 2024,
+          "sales": 12151777,
+          "formattedSales": "PKR 12,151,777",
+          "transactions": 651,
+          "avgValue": 18666
+        },
+        {
+          "month": "2024-07",
+          "year": 2024,
+          "sales": 17932080,
+          "formattedSales": "PKR 17,932,080",
+          "transactions": 878,
+          "avgValue": 20424
+        },
+        {
+          "month": "2024-08",
+          "year": 2024,
+          "sales": 15047690,
+          "formattedSales": "PKR 15,047,690",
+          "transactions": 806,
+          "avgValue": 18670
+        },
+        {
+          "month": "2024-09",
+          "year": 2024,
+          "sales": 14278106,
+          "formattedSales": "PKR 14,278,106",
+          "transactions": 684,
+          "avgValue": 20874
+        },
+        {
+          "month": "2024-10",
+          "year": 2024,
+          "sales": 13455466,
+          "formattedSales": "PKR 13,455,466",
+          "transactions": 580,
+          "avgValue": 23199
+        },
+        {
+          "month": "2024-11",
+          "year": 2024,
+          "sales": 9314375,
+          "formattedSales": "PKR 9,314,375",
+          "transactions": 496,
+          "avgValue": 18779
+        }
+      ]
+    },
+    "timestamp": "2025-12-18T05:30:43.501Z"
+  },
+  {
+    "success": true,
+    "analysis": {
+      "trainingPeriod": {
+        "description": "January 2023 - November 2024",
+        "dataPoints": 23,
+        "totalSales": 276706912,
+        "avgMonthlySales": 12030735
+      },
+      "prediction": {
+        "targetMonth": "December 2024",
+        "predictedSales": 5218279,
+        "formattedPrediction": "PKR 5,218,279",
+        "confidence": 0.8472007227837337,
+        "model": "XGBoost Regression"
+      },
+      "actualResults": {
+        "actualSales": 11234122,
+        "formattedActual": "PKR 11,234,122",
+        "transactionCount": 544,
+        "avgTransactionValue": 20651
+      },
+      "comparison": {
+        "predictionAccuracy": 46.45026108849451,
+        "absoluteError": 6015843,
+        "percentageError": 53.54973891150549
+      },
+      "modelPerformance": {
+        "rmse": 109236,
+        "mae": 78840,
+        "r2": 0.8472,
+        "sampleSize": 581
+      },
+      "monthlyTrends": [
+        {
+          "month": "2023-01",
+          "year": 2023,
+          "sales": 10333100,
+          "formattedSales": "PKR 10,333,100",
+          "transactions": 721,
+          "avgValue": 14332
+        },
+        {
+          "month": "2023-02",
+          "year": 2023,
+          "sales": 10425750,
+          "formattedSales": "PKR 10,425,750",
+          "transactions": 695,
+          "avgValue": 15001
+        },
+        {
+          "month": "2023-03",
+          "year": 2023,
+          "sales": 8586025,
+          "formattedSales": "PKR 8,586,025",
+          "transactions": 664,
+          "avgValue": 12931
+        },
+        {
+          "month": "2023-04",
+          "year": 2023,
+          "sales": 5369200,
+          "formattedSales": "PKR 5,369,200",
+          "transactions": 407,
+          "avgValue": 13192
+        },
+        {
+          "month": "2023-05",
+          "year": 2023,
+          "sales": 15249902,
+          "formattedSales": "PKR 15,249,902",
+          "transactions": 1006,
+          "avgValue": 15159
+        },
+        {
+          "month": "2023-06",
+          "year": 2023,
+          "sales": 12496800,
+          "formattedSales": "PKR 12,496,800",
+          "transactions": 855,
+          "avgValue": 14616
+        },
+        {
+          "month": "2023-07",
+          "year": 2023,
+          "sales": 11874517,
+          "formattedSales": "PKR 11,874,517",
+          "transactions": 699,
+          "avgValue": 16988
+        },
+        {
+          "month": "2023-08",
+          "year": 2023,
+          "sales": 16687686,
+          "formattedSales": "PKR 16,687,686",
+          "transactions": 945,
+          "avgValue": 17659
+        },
+        {
+          "month": "2023-09",
+          "year": 2023,
+          "sales": 14748966,
+          "formattedSales": "PKR 14,748,966",
+          "transactions": 786,
+          "avgValue": 18765
+        },
+        {
+          "month": "2023-10",
+          "year": 2023,
+          "sales": 11309216,
+          "formattedSales": "PKR 11,309,216",
+          "transactions": 710,
+          "avgValue": 15928
+        },
+        {
+          "month": "2023-11",
+          "year": 2023,
+          "sales": 11201471,
+          "formattedSales": "PKR 11,201,471",
+          "transactions": 570,
+          "avgValue": 19652
+        },
+        {
+          "month": "2023-12",
+          "year": 2023,
+          "sales": 10206420,
+          "formattedSales": "PKR 10,206,420",
+          "transactions": 509,
+          "avgValue": 20052
+        },
+        {
+          "month": "2024-01",
+          "year": 2024,
+          "sales": 11725300,
+          "formattedSales": "PKR 11,725,300",
+          "transactions": 576,
+          "avgValue": 20356
+        },
+        {
+          "month": "2024-02",
+          "year": 2024,
+          "sales": 10729893,
+          "formattedSales": "PKR 10,729,893",
+          "transactions": 542,
+          "avgValue": 19797
+        },
+        {
+          "month": "2024-03",
+          "year": 2024,
+          "sales": 9421790,
+          "formattedSales": "PKR 9,421,790",
+          "transactions": 453,
+          "avgValue": 20799
+        },
+        {
+          "month": "2024-04",
+          "year": 2024,
+          "sales": 10147256,
+          "formattedSales": "PKR 10,147,256",
+          "transactions": 486,
+          "avgValue": 20879
+        },
+        {
+          "month": "2024-05",
+          "year": 2024,
+          "sales": 14014126,
+          "formattedSales": "PKR 14,014,126",
+          "transactions": 748,
+          "avgValue": 18735
+        },
+        {
+          "month": "2024-06",
+          "year": 2024,
+          "sales": 12151777,
+          "formattedSales": "PKR 12,151,777",
+          "transactions": 651,
+          "avgValue": 18666
+        },
+        {
+          "month": "2024-07",
+          "year": 2024,
+          "sales": 17932080,
+          "formattedSales": "PKR 17,932,080",
+          "transactions": 878,
+          "avgValue": 20424
+        },
+        {
+          "month": "2024-08",
+          "year": 2024,
+          "sales": 15047690,
+          "formattedSales": "PKR 15,047,690",
+          "transactions": 806,
+          "avgValue": 18670
+        },
+        {
+          "month": "2024-09",
+          "year": 2024,
+          "sales": 14278106,
+          "formattedSales": "PKR 14,278,106",
+          "transactions": 684,
+          "avgValue": 20874
+        },
+        {
+          "month": "2024-10",
+          "year": 2024,
+          "sales": 13455466,
+          "formattedSales": "PKR 13,455,466",
+          "transactions": 580,
+          "avgValue": 23199
+        },
+        {
+          "month": "2024-11",
+          "year": 2024,
+          "sales": 9314375,
+          "formattedSales": "PKR 9,314,375",
+          "transactions": 496,
+          "avgValue": 18779
+        }
+      ]
+    },
+    "timestamp": "2026-01-13T02:54:14.349Z"
+  },
+  {
+    "success": true,
+    "analysis": {
+      "trainingPeriod": {
+        "description": "January 2023 - November 2024",
+        "dataPoints": 23,
+        "totalSales": 276706912,
+        "avgMonthlySales": 12030735
+      },
+      "prediction": {
+        "targetMonth": "December 2024",
+        "predictedSales": 13389166,
+        "formattedPrediction": "PKR 13,389,166",
+        "confidence": 0.7,
+        "model": "XGBoost Regression"
+      },
+      "actualResults": {
+        "actualSales": 11234122,
+        "formattedActual": "PKR 11,234,122",
+        "transactionCount": 544,
+        "avgTransactionValue": 20651
+      },
+      "comparison": {
+        "predictionAccuracy": 80.8169788435625,
+        "absoluteError": 2155044,
+        "percentageError": 19.183021156437505
+      },
+      "modelPerformance": {
+        "rmse": 267771,
+        "mae": 208422,
+        "r2": 0.0818,
+        "sampleSize": 581
+      },
+      "monthlyTrends": [
+        {
+          "month": "2023-01",
+          "year": 2023,
+          "sales": 10333100,
+          "formattedSales": "PKR 10,333,100",
+          "transactions": 721,
+          "avgValue": 14332
+        },
+        {
+          "month": "2023-02",
+          "year": 2023,
+          "sales": 10425750,
+          "formattedSales": "PKR 10,425,750",
+          "transactions": 695,
+          "avgValue": 15001
+        },
+        {
+          "month": "2023-03",
+          "year": 2023,
+          "sales": 8586025,
+          "formattedSales": "PKR 8,586,025",
+          "transactions": 664,
+          "avgValue": 12931
+        },
+        {
+          "month": "2023-04",
+          "year": 2023,
+          "sales": 5369200,
+          "formattedSales": "PKR 5,369,200",
+          "transactions": 407,
+          "avgValue": 13192
+        },
+        {
+          "month": "2023-05",
+          "year": 2023,
+          "sales": 15249902,
+          "formattedSales": "PKR 15,249,902",
+          "transactions": 1006,
+          "avgValue": 15159
+        },
+        {
+          "month": "2023-06",
+          "year": 2023,
+          "sales": 12496800,
+          "formattedSales": "PKR 12,496,800",
+          "transactions": 855,
+          "avgValue": 14616
+        },
+        {
+          "month": "2023-07",
+          "year": 2023,
+          "sales": 11874517,
+          "formattedSales": "PKR 11,874,517",
+          "transactions": 699,
+          "avgValue": 16988
+        },
+        {
+          "month": "2023-08",
+          "year": 2023,
+          "sales": 16687686,
+          "formattedSales": "PKR 16,687,686",
+          "transactions": 945,
+          "avgValue": 17659
+        },
+        {
+          "month": "2023-09",
+          "year": 2023,
+          "sales": 14748966,
+          "formattedSales": "PKR 14,748,966",
+          "transactions": 786,
+          "avgValue": 18765
+        },
+        {
+          "month": "2023-10",
+          "year": 2023,
+          "sales": 11309216,
+          "formattedSales": "PKR 11,309,216",
+          "transactions": 710,
+          "avgValue": 15928
+        },
+        {
+          "month": "2023-11",
+          "year": 2023,
+          "sales": 11201471,
+          "formattedSales": "PKR 11,201,471",
+          "transactions": 570,
+          "avgValue": 19652
+        },
+        {
+          "month": "2023-12",
+          "year": 2023,
+          "sales": 10206420,
+          "formattedSales": "PKR 10,206,420",
+          "transactions": 509,
+          "avgValue": 20052
+        },
+        {
+          "month": "2024-01",
+          "year": 2024,
+          "sales": 11725300,
+          "formattedSales": "PKR 11,725,300",
+          "transactions": 576,
+          "avgValue": 20356
+        },
+        {
+          "month": "2024-02",
+          "year": 2024,
+          "sales": 10729893,
+          "formattedSales": "PKR 10,729,893",
+          "transactions": 542,
+          "avgValue": 19797
+        },
+        {
+          "month": "2024-03",
+          "year": 2024,
+          "sales": 9421790,
+          "formattedSales": "PKR 9,421,790",
+          "transactions": 453,
+          "avgValue": 20799
+        },
+        {
+          "month": "2024-04",
+          "year": 2024,
+          "sales": 10147256,
+          "formattedSales": "PKR 10,147,256",
+          "transactions": 486,
+          "avgValue": 20879
+        },
+        {
+          "month": "2024-05",
+          "year": 2024,
+          "sales": 14014126,
+          "formattedSales": "PKR 14,014,126",
+          "transactions": 748,
+          "avgValue": 18735
+        },
+        {
+          "month": "2024-06",
+          "year": 2024,
+          "sales": 12151777,
+          "formattedSales": "PKR 12,151,777",
+          "transactions": 651,
+          "avgValue": 18666
+        },
+        {
+          "month": "2024-07",
+          "year": 2024,
+          "sales": 17932080,
+          "formattedSales": "PKR 17,932,080",
+          "transactions": 878,
+          "avgValue": 20424
+        },
+        {
+          "month": "2024-08",
+          "year": 2024,
+          "sales": 15047690,
+          "formattedSales": "PKR 15,047,690",
+          "transactions": 806,
+          "avgValue": 18670
+        },
+        {
+          "month": "2024-09",
+          "year": 2024,
+          "sales": 14278106,
+          "formattedSales": "PKR 14,278,106",
+          "transactions": 684,
+          "avgValue": 20874
+        },
+        {
+          "month": "2024-10",
+          "year": 2024,
+          "sales": 13455466,
+          "formattedSales": "PKR 13,455,466",
+          "transactions": 580,
+          "avgValue": 23199
+        },
+        {
+          "month": "2024-11",
+          "year": 2024,
+          "sales": 9314375,
+          "formattedSales": "PKR 9,314,375",
+          "transactions": 496,
+          "avgValue": 18779
+        }
+      ]
+    },
+    "timestamp": "2026-01-13T02:54:41.726Z"
+  }
+]
